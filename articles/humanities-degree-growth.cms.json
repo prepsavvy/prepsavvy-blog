@@ -13,6 +13,7 @@
     "clusterId": "humanities",
     "primaryKeyword": "humanities degree growth",
     "market": "US",
+    "authorId": "041cfe25-3c0c-4cd4-ba35-5317bbd610f5",
     "seoTitle": "Where Humanities Degrees Are Growing at Public Universities",
     "metaDescription": "Compare humanities degree growth at U.S. public universities, with official award counts, subject breakdowns and reproducible charts.",
     "sources": [
@@ -42,6 +43,7 @@
       }
     ],
     "pipelineRunId": "humanities-growth-2026-10-26",
-    "canonVersion": "humanities-ipeds-2021-2024-v1"
+    "canonVersion": "humanities-ipeds-2021-2024-v1",
+    "heroAssetId": "94c29c8a-d025-452e-8804-4b036efe8af3"
   }
 }
