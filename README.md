@@ -2,6 +2,8 @@
 
 Research data and reproducible figures supporting the [PrepSavvy blog](https://prepsavvy.ai/blog).
 
+The [pipeline runbook](PIPELINE.md) documents each stage from source collection to a published post.
+
 ## Studies
 
 | Study | Evidence | Editorial status |
