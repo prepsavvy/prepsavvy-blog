@@ -6,7 +6,7 @@ This inventory lists research data that PrepSavvy has already sourced and that c
 
 - Sources reviewed: this repository (`studies.json`, `data/`, `articles/`), the private repositories `prepsavvy-intelligence`, `prepsavvy-brand`, `prepsavvy-scrapers`, `prepsavvy-analytics` and `prepsavvy-factory`, the `prepsavvy` application data folder, and BigQuery project `prepsavvy-prod` (datasets `prepsavvy_research` and `search_intel_raw`).
 - Published inventory: the live blog index and `https://prepsavvy.ai/sitemap-blog.xml`, fetched 16 December 2026.
-- Search demand: Google Keyword Planner snapshots in `prepsavvy-prod.search_intel_raw.gkp_keyword_snapshot` (166,117 rows, US and India, snapshots 29 September to 7 October 2026). Keyword Planner reports volumes in buckets (50, 500, 5,000, 50,000 a month). The seed set was built around exam, MBA and study-abroad terms, so the absence of a keyword means "not measured", not "no demand". US volumes are cited unless marked otherwise.
+- Search demand: Google Keyword Planner snapshots in `prepsavvy-prod.search_intel_raw.gkp_keyword_snapshot`, archived 2026-12-22 to `gs://prepsavvy-prod-bq-archive/2026-12-22/search_intel_raw/gkp_keyword_snapshot/` (restore with `restore.py` there) (166,117 rows, US and India, snapshots 29 September to 7 October 2026). Keyword Planner reports volumes in buckets (50, 500, 5,000, 50,000 a month). The seed set was built around exam, MBA and study-abroad terms, so the absence of a keyword means "not measured", not "no demand". US volumes are cited unless marked otherwise.
 - Ranking: evidence readiness (1 to 5) multiplied by search demand and audience fit for GRE/GMAT and graduate-school applicants (1 to 5). Maximum 25.
 
 ## Published posts on 16 December 2026
